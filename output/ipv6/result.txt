@@ -1,25 +1,23 @@
 🕘️更新时间,#genre#
-2026-12-22 03:35:24,http://cdn5.163189.xyz/163189/cctv1$订阅源
+2026-12-24 01:03:58,http://go.kdsvip.top/ysp/cctv1$订阅源
 
 📺央视频道,#genre#
+CCTV-1,http://go.kdsvip.top/ysp/cctv1$订阅源
+CCTV-1,http://go.kdsvip.top/ysp/cctv1$订阅源
 CCTV-1,http://cdn5.163189.xyz/163189/cctv1$订阅源
 CCTV-1,http://cdn5.163189.xyz/163189/cctv1$订阅源
 CCTV-1,http://cdn5.163189.xyz/163189/rthk33$订阅源
-CCTV-1,http://go.kdsvip.top/ysp/cctv1$订阅源
-CCTV-1,http://go.kdsvip.top/ysp/cctv1$订阅源
-CCTV-2,http://cdn5.163189.xyz/163189/cctv2$订阅源
 CCTV-2,http://go.kdsvip.top/ysp/cctv2$订阅源
-CCTV-2,http://pull-hls-f11.douyincdn.com/media/stream-120582480369812140.m3u8?expire=1798189628&sign=febb5201324c9e78dc569de40f835c57&major_anchor_level=common&exp_hrchy=w1&arch_hrchy=w1&t_id=037-202612181707075290ED3B0D4C8B08A409-Ja39Za$订阅源
-CCTV-2,http://pull-hls-f11.douyincdn.com/media/stream-120582480369812140.m3u8?expire=1798189628&sign=febb5201324c9e78dc569de40f835c57&major_anchor_level=common&exp_hrchy=w1&arch_hrchy=w1&t_id=037-202612181707075290ED3B0D4C8B08A409-Ja39Za$订阅源
+CCTV-2,http://cdn5.163189.xyz/163189/cctv2$订阅源
 CCTV-3,http://cdn5.163189.xyz/163189/cctv3$订阅源
-CCTV-4,http://cdn5.163189.xyz/163189/cctv4$订阅源
 CCTV-4,http://go.kdsvip.top/ysp/cctv4$订阅源
+CCTV-4,http://cdn5.163189.xyz/163189/cctv4$订阅源
 CCTV-5+,http://go.kdsvip.top/ysp/cctv5p$订阅源
 CCTV-6,http://go.kdsvip.top/ysp/cctv6$订阅源
 CCTV-7,http://go.kdsvip.top/ysp/cctv7$订阅源
 CCTV-8,http://go.kdsvip.top/ysp/cctv8$订阅源
-CCTV-12,http://cdn5.163189.xyz/163189/cctv12$订阅源
 CCTV-12,http://go.kdsvip.top/ysp/cctv12$订阅源
+CCTV-12,http://cdn5.163189.xyz/163189/cctv12$订阅源
 CCTV-13,https://ldncctvwbcdcnc.v.wscdns.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8$订阅源
 CCTV-13,https://ldncctvwbcdcnc.v.wscdns.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8$订阅源
 CCTV-14,http://cdn5.163189.xyz/163189/cctv14$订阅源
@@ -27,16 +25,14 @@ CCTV-14,https://event.pull.hebtv.com/jishi/cp2.m3u8$订阅源
 CCTV-14,https://event.pull.hebtv.com/jishi/cp2.m3u8$订阅源
 CCTV-14,https://event.pull.hebtv.com/jishi/cp2.m3u8#rtsp://103.251.96.71/PLTV/88888888/224/3221225783/10000100000000060000000000726027_0.smil?icpid=SSPID&accounttype=1&limitflux=-1&limitdur=-1&accountinfo=:20240213104135$订阅源
 CCTV-15,http://go.kdsvip.top/ysp/cctv15$订阅源
-CCTV-16,http://cdn5.163189.xyz/163189/cctv16$订阅源
 CCTV-16,http://go.kdsvip.top/ysp/cctv16$订阅源
-CCTV-17,http://cdn5.163189.xyz/163189/cctv17$订阅源
+CCTV-16,http://cdn5.163189.xyz/163189/cctv16$订阅源
 CCTV-17,http://go.kdsvip.top/ysp/cctv17$订阅源
+CCTV-17,http://cdn5.163189.xyz/163189/cctv17$订阅源
 
 📡卫视频道,#genre#
 北京卫视,http://go.kdsvip.top/ysp/bjws$订阅源
 天津卫视,http://go.kdsvip.top/ysp/tjws$订阅源
-天津卫视,https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/5f03d9f1684241f696b25a19ffc44145/main.m3u8$订阅源
-天津卫视,https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/5f03d9f1684241f696b25a19ffc44145/main.m3u8$订阅源
 重庆卫视,http://go.kdsvip.top/ysp/cqws$订阅源
 黑龙江卫视,http://go.kdsvip.top/ysp/hljws$订阅源
 辽宁卫视,http://go.kdsvip.top/ysp/lnws$订阅源
@@ -67,6 +63,8 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17$订阅源
 陕西卫视,http://go.kdsvip.top/ysp/sxws$订阅源
 海南卫视,http://go.kdsvip.top/ysp/hainws$订阅源
 三沙卫视,http://go.kdsvip.top/ysp/ssws$订阅源
+三沙卫视,http://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8$订阅源
+三沙卫视,http://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8$订阅源
 三沙卫视,https://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8$订阅源
 三沙卫视,https://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8$订阅源
 海峡卫视,http://cdn5.163189.xyz/163189/hxws$订阅源
@@ -85,28 +83,19 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17$订阅源
 南京教科,http://nklive.nbs.cn/hls/75b3c462-b831-4de7-a34b-5d3221db2069/index.m3u8$订阅源
 浙江民生休闲,https://ali-xwl.cztv.com/live/channel061080Pnew.m3u8$订阅源
 浙江经济生活,https://ali-xwl.cztv.com/live/channel03720Pnew.m3u8$订阅源
-河北都市,https://tv.pull.hebtv.com/jishi/dushipindao.m3u8?t=1854721069&k=50ffb8a4f5bdbdec2e065070270be4f7$订阅源
-河北都市,https://tv.pull.hebtv.com/jishi/dushipindao.m3u8?t=1854721069&k=50ffb8a4f5bdbdec2e065070270be4f7$订阅源
 厦门卫视,http://go.kdsvip.top/ysp/xmws$订阅源
 
 📺港澳台频道,#genre#
 ViuTV,http://cdn5.163189.xyz/163189/viu$订阅源
-ViuTV,http://ktpremium.world:2095/live/80996723/20332/870528.ts$订阅源
-ViuTV,http://ktpremium.world:2095/live/80996723/20332/870528.ts$订阅源
 ViuTV,https://10.fast.hidns.vip/163189/viu/$订阅源
 ViuTV,https://10.fast.hidns.vip/163189/viu/video/index.php$订阅源
 ViuTV,https://cdn.qd.je/163189/viu$订阅源
 ViuTV,https://cdn.qd.je/163189.php?id=viu$订阅源
 ViuTVsix,https://10.fast.hidns.vip/163189/viu6/$订阅源
 ViuTVsix,https://cdn.qd.je/163189/viu6$订阅源
-台视,http://ktpremium.world:2095/live/80996723/20332/515021.ts$订阅源
-中视,http://ktpremium.world:2095/live/80996723/20332/515019.ts$订阅源
 中视,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV42.m3u8$订阅源
 中视,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV42.m3u8$订阅源
 中视,https://epg.pw/stream/850967cb490cf3c98e20a19b56de0e5a029710949cff71a4132bf059dcf656bc.m3u8$订阅源
 中视,https://epg.pw/stream/850967cb490cf3c98e20a19b56de0e5a029710949cff71a4132bf059dcf656bc.m3u8$订阅源
-华视,http://ktpremium.world:2095/live/80996723/20332/515017.ts$订阅源
 华视,https://epg.pw/stream/2ef08642072574008f65939021951a59fe9fc71369c751393f40a1b2234e18c9.m3u8$订阅源
-民视,http://ktpremium.world:2095/live/80996723/20332/515015.ts$订阅源
 公视,https://epg.pw/stream/5c0663273403c40461cd1ae04cc5cfa4bb9d5d626270d5ec1754aeb554c3020b.m3u8$订阅源
-TVBS,http://ktpremium.world:2095/live/80996723/20332/870537.ts$订阅源
