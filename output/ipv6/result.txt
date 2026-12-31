@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-30 01:37:33,http://cdn5.163189.xyz/163189/cctv1$订阅源
+2027-01-01 01:36:04,http://cdn5.163189.xyz/163189/cctv1$订阅源
 
 📺央视频道,#genre#
 CCTV-1,http://cdn5.163189.xyz/163189/cctv1$订阅源
@@ -51,8 +51,10 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17$订阅源
 山东卫视,http://go.kdsvip.top/ysp/sdws$订阅源
 河南卫视,http://go.kdsvip.top/ysp/henws$订阅源
 安徽卫视,http://go.kdsvip.top/ysp/ahws$订阅源
+江苏卫视,http://go.kdsvip.top/ysp/jsws$订阅源
 浙江卫视,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8$订阅源
 浙江卫视,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8$订阅源
+浙江卫视,http://go.kdsvip.top/ysp/zjws$订阅源
 浙江卫视,https://ali-xwl.cztv.com/live/channel01720Pnew.m3u8$订阅源
 浙江卫视,https://ali-xwl.cztv.com/live/channel01720Pnew.m3u8$订阅源
 浙江卫视,https://ali-xwl.cztv.com/live/channel011080Pnew.m3u8$订阅源
@@ -72,20 +74,14 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17$订阅源
 陕西卫视,http://go.kdsvip.top/ysp/sxws$订阅源
 海南卫视,http://go.kdsvip.top/ysp/hainws$订阅源
 三沙卫视,http://go.kdsvip.top/ysp/ssws$订阅源
-三沙卫视,http://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8$订阅源
-三沙卫视,http://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8$订阅源
-三沙卫视,https://hainaniptv.pages.dev/play?id=5$订阅源
-三沙卫视,https://hainaniptv.pages.dev/play?id=5$订阅源
-三沙卫视,https://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8$订阅源
-三沙卫视,https://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8$订阅源
 海峡卫视,https://cdn.qd.je/163189/hxws$订阅源
 海峡卫视,https://cdn.qd.je/163189/hxws2$订阅源
 海峡卫视,https://cdn.qd.je/163189.php?id=hxws$订阅源
 海峡卫视,https://cdn.qd.je/163189.php?id=hxws2$订阅源
-海峡卫视,https://10.fast.hidns.vip/163189/hxws/$订阅源
-海峡卫视,https://10.fast.hidns.vip/163189/hxws/$订阅源
 海峡卫视,http://cdn5.163189.xyz/163189/hxws$订阅源
 海峡卫视,http://cdn5.163189.xyz/163189/hxws2$订阅源
+海峡卫视,https://10.fast.hidns.vip/163189/hxws/$订阅源
+海峡卫视,https://10.fast.hidns.vip/163189/hxws/$订阅源
 兵团卫视,http://go.kdsvip.top/ysp/btws$订阅源
 
 📺地方频道,#genre#
@@ -99,10 +95,13 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17$订阅源
 📺港澳台频道,#genre#
 ViuTV,https://cdn.qd.je/163189/viu$订阅源
 ViuTV,https://cdn.qd.je/163189.php?id=viu$订阅源
+ViuTV,http://cdn5.163189.xyz/163189/viu$订阅源
 ViuTV,https://10.fast.hidns.vip/163189/viu/$订阅源
 ViuTV,https://10.fast.hidns.vip/163189/viu/video/index.php$订阅源
-ViuTV,http://cdn5.163189.xyz/163189/viu$订阅源
 ViuTVsix,https://cdn.qd.je/163189/viu6$订阅源
 ViuTVsix,https://10.fast.hidns.vip/163189/viu6/$订阅源
 中视,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV42.m3u8$订阅源
 中视,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV42.m3u8$订阅源
+华视,https://epg.pw/stream/2ef08642072574008f65939021951a59fe9fc71369c751393f40a1b2234e18c9.m3u8$订阅源
+华视,https://epg.pw/stream/2ef08642072574008f65939021951a59fe9fc71369c751393f40a1b2234e18c9.m3u8$订阅源
+公视,https://epg.pw/stream/5c0663273403c40461cd1ae04cc5cfa4bb9d5d626270d5ec1754aeb554c3020b.m3u8$订阅源
